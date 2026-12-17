@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#fff7f8">
 <meta name="description" content="Bela Mania Confeitaria Artesanal: doces e bolos feitos com carinho.">
 <title>Bela Mania | Confeitaria Artesanal</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23f7dce7'/%3E%3Ctext x='50' y='68' font-size='54' text-anchor='middle'%3E%F0%9F%8E%82%3C/text%3E%3C/svg%3E">
+<link id="fav" rel="icon" type="image/svg+xml" href="">
 <style>
 :root{--pink:#c84078;--dark:#8d315b;--rose:#fff0f4;--cream:#fffaf7;--ink:#382a30;--muted:#77666e}
 *{box-sizing:border-box}
@@ -97,7 +97,7 @@ nav a{font-size:.82rem}
     <nav aria-label="Menu">
       <a href="#sobre">Sobre</a><a href="#cardapio">Cardápio</a><a href="#galeria">Galeria</a><a href="#contato">Contato</a>
     </nav>
-    <a class="btn" href="https://wa.me" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+    <a class="btn link-zap" href="#" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
   </div>
 </header>
 <main>
@@ -109,7 +109,7 @@ nav a{font-size:.82rem}
       <p class="lead">Na Bela Mania tem variedade de doces, bolos e outras gostosuras artesanais. Tudo preparado com carinho e capricho para adoçar seu dia e deixar cada comemoração ainda mais especial.</p>
       <div class="actions">
         <a class="btn" href="#cardapio">Ver cardápio ↓</a>
-        <a class="btn outline" href="https://www.instagram.com/belamania.confeitaria?evlk=em4xMDh5aHoycXFn" target="_blank" rel="noopener">Conheça nosso Instagram</a>
+        <a class="btn outline link-ig" href="#" target="_blank" rel="noopener">Conheça nosso Instagram</a>
       </div>
     </div>
     <div class="cake-art" aria-label="Bolo decorado">🎂</div>
@@ -173,9 +173,9 @@ nav a{font-size:.82rem}
     <div class="contact-grid">
       <article class="contact-card"><h3>📍 Onde estamos</h3><p>Galeria Francisco Spinha<br>São João Novo, no Roque</p></article>
       <article class="contact-card"><h3>🕒 Horário</h3><p>Segunda a sábado: 10h às 18h<br>Domingo: 10h às 13h</p></article>
-      <article class="contact-card"><h3>💬 Fale com a gente</h3><p><a href="https://wa.me" target="_blank" rel="noopener">WhatsApp: (11) 94170-4664</a><br><a href="https://www.instagram.com/belamania.confeitaria?evlk=em4xMDh5aHoycXFn" target="_blank" rel="noopener">@belamania.confeitaria</a></p></article>
+      <article class="contact-card"><h3>💬 Fale com a gente</h3><p><a class="link-zap" href="#" target="_blank" rel="noopener">WhatsApp: (11) 94170-4664</a><br><a class="link-ig" href="#" target="_blank" rel="noopener">@belamania.confeitaria</a></p></article>
     </div>
-    <div class="center"><a class="btn" href="https://wa.me" target="_blank" rel="noopener">Fazer pedido pelo WhatsApp</a></div>
+    <div class="center"><a class="btn link-zap" href="#" target="_blank" rel="noopener">Fazer pedido pelo WhatsApp</a></div>
   </div>
 </section>
 </main>
@@ -185,5 +185,15 @@ nav a{font-size:.82rem}
     <div class="credit"><p>© 2026 Bela Mania</p><p>Site criado por Caio</p></div>
   </div>
 </footer>
+<script>
+const tel = "5511941704664";
+const zapUrl = "https://whatsapp.com" + tel + "&text=" + encodeURIComponent("Olá! Vim pelo site da Bela Mania e gostaria de fazer um pedido.");
+const igUrl = "https://instagram.com" + "belamania.confeitaria?evlk=em4xMDh5aHoycXFn";
+document.querySelectorAll(".link-zap").forEach(el => el.href = zapUrl);
+document.querySelectorAll(".link-ig").forEach(el => el.href = igUrl);
+
+const svg = "<svg xmlns='http://w3.org' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23f7dce7'/><text x='50' y='68' font-size='54' text-anchor='middle'>🎂</text></svg>";
+document.getElementById("fav").href = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+</script>
 </body>
 </html>
