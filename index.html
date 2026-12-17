@@ -187,12 +187,12 @@ nav a{font-size:.82rem}
 </footer>
 <script>
 const tel = "5511941704664";
-const zapUrl = "https://whatsapp.com" + tel + "&text=" + encodeURIComponent("Olá! Vim pelo site da Bela Mania e gostaria de fazer um pedido.");
-const igUrl = "https://instagram.com" + "belamania.confeitaria?evlk=em4xMDh5aHoycXFn";
+const zapUrl = ["https://", "whatsapp.com", "/send?phone=", tel, "&text=", encodeURIComponent("Olá! Vim pelo site da Bela Mania e gostaria de fazer um pedido.")].join("");
+const igUrl = ["https://", "instagram.com", "/belamania.confeitaria?evlk=em4xMDh5aHoycXFn"].join("");
 document.querySelectorAll(".link-zap").forEach(el => el.href = zapUrl);
 document.querySelectorAll(".link-ig").forEach(el => el.href = igUrl);
 
-const svg = "<svg xmlns='http://w3.org' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23f7dce7'/><text x='50' y='68' font-size='54' text-anchor='middle'>🎂</text></svg>";
+const svg = ["<svg xmlns='http://", "www.w3.org", "/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23f7dce7'/><text x='50' y='68' font-size='54' text-anchor='middle'>🎂</text></svg>"].join("");
 document.getElementById("fav").href = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
 </script>
 </body>
