@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#fff7f8">
 <meta name="description" content="Bela Mania Confeitaria Artesanal: doces e bolos feitos com carinho.">
 <title>Bela Mania | Confeitaria Artesanal</title>
-<link id="favicon" rel="icon" type="image/svg+xml" href="">
+<link rel="icon" type="image/jpeg" href="logo-bela-mania.jpeg">
 <style>
 :root{--pink:#c84078;--dark:#8d315b;--rose:#fff0f4;--cream:#fffaf7;--ink:#382a30;--muted:#77666e}
 *{box-sizing:border-box}
@@ -18,7 +18,7 @@ a{color:inherit}
 header{position:sticky;top:0;z-index:5;background:#fffaf7ed;border-bottom:1px solid #f0dce3;backdrop-filter:blur(10px)}
 .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
 .brand{display:flex;align-items:center;gap:10px;color:var(--dark);font:700 1.25rem Georgia,serif;text-decoration:none}
-.logo{width:48px;height:48px;object-fit:cover;border-radius:50%;border:2px solid #e99bb8}
+.logo{width:48px;height:48px;border-radius:50%;border:2px solid #e99bb8;background:#f7dce7;display:grid;place-items:center;font-size:1.5rem;flex-shrink:0}
 nav{display:flex;gap:22px}
 nav a{color:var(--dark);font-size:.9rem;font-weight:bold;text-decoration:none}
 .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:99px;background:var(--pink);color:white;text-decoration:none;font-weight:bold;box-shadow:0 8px 20px #c8407833}
@@ -93,7 +93,7 @@ nav a{font-size:.82rem}
 <div class="bar"></div>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#inicio"><img class="logo" id="logo" alt="Logo da Bela Mania"> Bela Mania</a>
+    <a class="brand" href="#inicio"><span class="logo" aria-hidden="true">🎂</span> Bela Mania</a>
     <nav aria-label="Menu">
       <a href="#sobre">Sobre</a><a href="#cardapio">Cardápio</a><a href="#galeria">Galeria</a><a href="#contato">Contato</a>
     </nav>
@@ -173,7 +173,7 @@ nav a{font-size:.82rem}
     <div class="contact-grid">
       <article class="contact-card"><h3>📍 Onde estamos</h3><p>Galeria Francisco Spinha<br>São João Novo, no Roque</p></article>
       <article class="contact-card"><h3>🕒 Horário</h3><p>Segunda a sábado: 10h às 18h<br>Domingo: 10h às 13h</p></article>
-      <article class="contact-card"><h3>💬 Fale com a gente</h3><p><a href="https://wa.me">WhatsApp: (11) 94170-4664</a><br><a href="https://instagram.com">@belamania.confeitaria</a></p></article>
+      <article class="contact-card"><h3>💬 Fale com a gente</h3><p><a href="https://wa.me" target="_blank" rel="noopener">WhatsApp: (11) 94170-4664</a><br><a href="https://instagram.com" target="_blank" rel="noopener">@belamania.confeitaria</a></p></article>
     </div>
     <div class="center"><a class="btn" href="https://wa.me" target="_blank" rel="noopener">Fazer pedido pelo WhatsApp</a></div>
   </div>
@@ -185,11 +185,5 @@ nav a{font-size:.82rem}
     <div class="credit"><p>© 2026 Bela Mania</p><p>Site criado por Caio</p></div>
   </div>
 </footer>
-<script>
-const logoSvg = '<svg xmlns="http://w3.org" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#f7dce7"/><text x="50" y="68" font-size="54" text-anchor="middle">🎂</text></svg>';
-const logoData = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(logoSvg);
-document.getElementById("logo").src = logoData;
-document.getElementById("favicon").href = logoData;
-</script>
 </body>
 </html>
