@@ -9,84 +9,44 @@
 <link id="fav" rel="icon" type="image/svg+xml" href="">
 <style>
 :root{--pink:#c84078;--dark:#8d315b;--rose:#fff0f4;--cream:#fffaf7;--ink:#382a30;--muted:#77666e}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 "Trebuchet MS",Arial,sans-serif}
-a{color:inherit}
-.wrap{width:min(1100px,calc(100% - 36px));margin:auto}
+a{color:inherit}.wrap{width:min(1100px,calc(100% - 36px));margin:auto}
 .bar{height:5px;background:linear-gradient(90deg,#ef4e92,#f6a52f,#ef4e92)}
 header{position:sticky;top:0;z-index:5;background:#fffaf7ed;border-bottom:1px solid #f0dce3;backdrop-filter:blur(10px)}
 .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
 .brand{display:flex;align-items:center;gap:10px;color:var(--dark);font:700 1.25rem Georgia,serif;text-decoration:none}
 .logo{width:48px;height:48px;border-radius:50%;border:2px solid #e99bb8;background:#f7dce7;display:grid;place-items:center;font-size:1.5rem;flex-shrink:0}
-nav{display:flex;gap:22px}
-nav a{color:var(--dark);font-size:.9rem;font-weight:bold;text-decoration:none}
+nav{display:flex;gap:22px}nav a{color:var(--dark);font-size:.9rem;font-weight:bold;text-decoration:none}
 .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:99px;background:var(--pink);color:white;text-decoration:none;font-weight:bold;box-shadow:0 8px 20px #c8407833}
 .hero{padding:72px 0;background:radial-gradient(ellipse at 88% 12%,#f9dce6,transparent 32%),linear-gradient(135deg,#fff2f5,#fffaf7 60%,#fce9ed)}
 .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:44px}
 .eyebrow{color:var(--pink);font-size:.76rem;font-weight:bold;letter-spacing:.14em;text-transform:uppercase}
 h1,h2,h3{font-family:Georgia,serif}
 h1{margin:8px 0;color:var(--dark);font-size:clamp(2.8rem,6vw,5rem);line-height:1.04;letter-spacing:-.05em}
-h1 em{color:var(--pink);font-weight:normal}
-.lead{color:var(--muted);font-size:1.08rem}
-.actions{display:flex;gap:12px;flex-wrap:wrap}
-.outline{background:transparent;color:var(--dark);border:1px solid #d9a9bc;box-shadow:none}
+h1 em{color:var(--pink);font-weight:normal}.lead{color:var(--muted);font-size:1.08rem}
+.actions{display:flex;gap:12px;flex-wrap:wrap}.outline{background:transparent;color:var(--dark);border:1px solid #d9a9bc;box-shadow:none}
 .cake-art{display:grid;place-items:center;min-height:330px;border-radius:50%;background:radial-gradient(circle,#fff 0 48%,#f7dce7 49%);border:1px solid #edc6d4;font-size:9rem;box-shadow:0 18px 45px #702e751f}
-.section{padding:74px 0;scroll-margin-top:85px}
-.about{background:white}
+.section{padding:74px 0;scroll-margin-top:85px}.about{background:white}
 .about-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:45px;align-items:center}
 .about-art{display:grid;place-items:center;min-height:250px;border-radius:40% 60% 55% 45%;background:linear-gradient(145deg,#f8dce7,#fff0dc);font-size:6rem}
 .heading{max-width:680px;margin:0 auto 34px;text-align:center}
 .heading h2,.about h2{color:var(--dark);font-size:clamp(2rem,4vw,3rem);line-height:1.1;margin:8px 0}
-.heading p,.about p{color:var(--muted)}
-.menu{background:#fff8f6}
+.heading p,.about p{color:var(--muted)}.menu{background:#fff8f6}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
 .card{padding:20px;border:1px solid #f0dfe4;border-radius:18px;background:white;box-shadow:0 8px 25px #702e750c}
-.card .emoji{font-size:2rem}
-.card h3{margin:7px 0;color:var(--dark);font-size:1.15rem}
-.card p{margin:0;color:var(--muted);font-size:.88rem}
-.gallery{background:white}
-.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card .emoji{font-size:2rem}.card h3{margin:7px 0;color:var(--dark);font-size:1.15rem}.card p{margin:0;color:var(--muted);font-size:.88rem}
+.gallery{background:white}.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .photo{display:grid;place-items:center;min-height:190px;border-radius:18px;background:linear-gradient(145deg,#f9dce6,#fff1e5);font-size:4rem}
-.photo:nth-child(even){background:linear-gradient(145deg,#f6e6d3,#f9d8e4)}
-.photo span{font-size:.82rem;font-weight:bold;color:var(--dark)}
-.contact{background:#873153;color:white}
-.contact .heading h2{color:white}
-.contact .heading p{color:#f3dce4}
+.photo:nth-child(even){background:linear-gradient(145deg,#f6e6d3,#f9d8e4)}.photo span{font-size:.82rem;font-weight:bold;color:var(--dark)}
+.contact{background:#873153;color:white}.contact .heading h2{color:white}.contact .heading p{color:#f3dce4}
 .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
 .contact-card{padding:21px;border:1px solid #ffffff33;border-radius:18px;background:#ffffff12}
-.contact-card h3{margin:7px 0;color:white}
-.contact-card p,.contact-card a{color:#f6e8ed;font-size:.91rem}
-.center{text-align:center;margin-top:25px}
-footer{padding:23px 0;background:#54283b;color:#f8e9ee}
-.foot{display:flex;justify-content:space-between;gap:20px}
-.foot p{margin:3px 0;color:#e5ccd5;font-size:.85rem}
-.credit{text-align:right;font-weight:bold}
-@media(max-width:800px){
-.nav{flex-wrap:wrap;justify-content:center;padding:10px}
-.brand{width:100%;justify-content:center}
-nav{gap:16px}
-.hero-grid{grid-template-columns:1fr}
-.cake-art{min-height:270px;font-size:7rem}
-.grid{grid-template-columns:repeat(2,1fr)}
-.about-grid{grid-template-columns:1fr}
-.about-art{min-height:200px}
-.contact-grid{grid-template-columns:1fr 1fr}
-}
-@media(max-width:500px){
-.wrap{width:calc(100% - 28px)}
-nav{flex-wrap:wrap;justify-content:center;gap:8px 16px}
-nav a{font-size:.82rem}
-.nav>.btn{padding:9px 14px}
-.hero{padding:48px 0}
-.actions{flex-direction:column}
-.actions .btn{width:100%}
-.grid,.contact-grid{grid-template-columns:1fr}
-.photos{grid-template-columns:1fr 1fr}
-.photo{min-height:145px}
-.foot{align-items:center;flex-direction:column;text-align:center}
-.credit{text-align:center}
-}
+.contact-card h3{margin:7px 0;color:white}.contact-card p,.contact-card a{color:#f6e8ed;font-size:.91rem}
+.center{text-align:center;margin-top:25px}footer{padding:23px 0;background:#54283b;color:#f8e9ee}
+.foot{display:flex;justify-content:space-between;gap:20px}.foot p{margin:3px 0;color:#e5ccd5;font-size:.85rem}.credit{text-align:right;font-weight:bold}
+@media(max-width:800px){.nav{flex-wrap:wrap;justify-content:center;padding:10px}.brand{width:100%;justify-content:center}nav{gap:16px}.hero-grid,.about-grid{grid-template-columns:1fr}.cake-art{min-height:270px;font-size:7rem}.grid,.contact-grid{grid-template-columns:repeat(2,1fr)}.about-art{min-height:200px}}
+@media(max-width:500px){.wrap{width:calc(100% - 28px)}nav{flex-wrap:wrap;justify-content:center;gap:8px 16px}nav a{font-size:.82rem}.nav>.btn{padding:9px 14px}.hero{padding:48px 0}.actions{flex-direction:column}.actions .btn{width:100%}.grid,.contact-grid{grid-template-columns:1fr}.photos{grid-template-columns:1fr 1fr}.photo{min-height:145px}.foot{align-items:center;flex-direction:column;text-align:center}.credit{text-align:center}}
 </style>
 </head>
 <body>
@@ -94,9 +54,7 @@ nav a{font-size:.82rem}
 <header>
   <div class="wrap nav">
     <a class="brand" href="#inicio"><span class="logo" aria-hidden="true">🎂</span> Bela Mania</a>
-    <nav aria-label="Menu">
-      <a href="#sobre">Sobre</a><a href="#cardapio">Cardápio</a><a href="#galeria">Galeria</a><a href="#contato">Contato</a>
-    </nav>
+    <nav aria-label="Menu"><a href="#sobre">Sobre</a><a href="#cardapio">Cardápio</a><a href="#galeria">Galeria</a><a href="#contato">Contato</a></nav>
     <a class="btn link-zap" href="#" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
   </div>
 </header>
@@ -107,10 +65,7 @@ nav a{font-size:.82rem}
       <p class="eyebrow">Confeitaria artesanal · São João Novo</p>
       <h1>Um toque de carinho em cada <em>delícia.</em></h1>
       <p class="lead">Na Bela Mania tem variedade de doces, bolos e outras gostosuras artesanais. Tudo preparado com carinho e capricho para adoçar seu dia e deixar cada comemoração ainda mais especial.</p>
-      <div class="actions">
-        <a class="btn" href="#cardapio">Ver cardápio ↓</a>
-        <a class="btn outline link-ig" href="#" target="_blank" rel="noopener">Conheça nosso Instagram</a>
-      </div>
+      <div class="actions"><a class="btn" href="#cardapio">Ver cardápio ↓</a><a class="btn outline link-ig" href="#" target="_blank" rel="noopener">Conheça nosso Instagram</a></div>
     </div>
     <div class="cake-art" aria-label="Bolo decorado">🎂</div>
   </div>
@@ -128,11 +83,7 @@ nav a{font-size:.82rem}
 </section>
 <section class="section menu" id="cardapio">
   <div class="wrap">
-    <div class="heading">
-      <p class="eyebrow">Cardápio Bela Mania</p>
-      <h2>Tem sempre uma delícia esperando por você.</h2>
-      <p>Sabores e disponibilidade podem variar. Consulte a loja para saber as opções do dia.</p>
-    </div>
+    <div class="heading"><p class="eyebrow">Cardápio Bela Mania</p><h2>Tem sempre uma delícia esperando por você.</h2><p>Sabores e disponibilidade podem variar. Consulte a loja para saber as opções do dia.</p></div>
     <div class="grid">
       <article class="card"><span class="emoji">🍬</span><h3>Doces variados</h3><p>Docinhos cheios de sabor para adoçar qualquer momento.</p></article>
       <article class="card"><span class="emoji">🎂</span><h3>Bolos de vários sabores</h3><p>Bolos fofinhos e gostosos para o café ou comemorações.</p></article>
@@ -148,11 +99,7 @@ nav a{font-size:.82rem}
 </section>
 <section class="section gallery" id="galeria">
   <div class="wrap">
-    <div class="heading">
-      <p class="eyebrow">Feitos para dar água na boca</p>
-      <h2>Um gostinho do que você encontra por aqui.</h2>
-      <p>Troque os desenhos por fotos reais dos produtos quando quiser.</p>
-    </div>
+    <div class="heading"><p class="eyebrow">Feitos para dar água na boca</p><h2>Um gostinho do que você encontra por aqui.</h2><p>Troque os desenhos por fotos reais dos produtos quando quiser.</p></div>
     <div class="photos">
       <div class="photo">🧁<span>Docinhos artesanais</span></div>
       <div class="photo">🎂<span>Bolos decorados</span></div>
@@ -165,11 +112,7 @@ nav a{font-size:.82rem}
 </section>
 <section class="section contact" id="contato">
   <div class="wrap">
-    <div class="heading">
-      <p class="eyebrow">Venha conhecer</p>
-      <h2>Seu próximo doce favorito está por aqui.</h2>
-      <p>Fale com a Bela Mania, veja as opções e faça seu pedido.</p>
-    </div>
+    <div class="heading"><p class="eyebrow">Venha conhecer</p><h2>Seu próximo doce favorito está por aqui.</h2><p>Fale com a Bela Mania, veja as opções e faça seu pedido.</p></div>
     <div class="contact-grid">
       <article class="contact-card"><h3>📍 Onde estamos</h3><p>Galeria Francisco Spinha<br>São João Novo, no Roque</p></article>
       <article class="contact-card"><h3>🕒 Horário</h3><p>Segunda a sábado: 10h às 18h<br>Domingo: 10h às 13h</p></article>
@@ -180,10 +123,7 @@ nav a{font-size:.82rem}
 </section>
 </main>
 <footer>
-  <div class="wrap foot">
-    <div><strong>✿ Bela Mania — Confeitaria Artesanal</strong><p>Doces, bolos e momentos feitos com carinho.</p></div>
-    <div class="credit"><p>© 2026 Bela Mania</p><p>Site criado por Caio</p></div>
-  </div>
+  <div class="wrap foot"><div><strong>✿ Bela Mania — Confeitaria Artesanal</strong><p>Doces, bolos e momentos feitos com carinho.</p></div><div class="credit"><p>© 2026 Bela Mania</p><p>Site criado por Caio</p></div></div>
 </footer>
 <script>
 const tel = "5511941704664";
@@ -191,7 +131,6 @@ const zapUrl = ["https://", "whatsapp.com", "/send?phone=", tel, "&text=", encod
 const igUrl = ["https://", "instagram.com", "/belamania.confeitaria?evlk=em4xMDh5aHoycXFn"].join("");
 document.querySelectorAll(".link-zap").forEach(el => el.href = zapUrl);
 document.querySelectorAll(".link-ig").forEach(el => el.href = igUrl);
-
 const svg = ["<svg xmlns='http://", "www.w3.org", "/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23f7dce7'/><text x='50' y='68' font-size='54' text-anchor='middle'>🎂</text></svg>"].join("");
 document.getElementById("fav").href = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
 </script>
